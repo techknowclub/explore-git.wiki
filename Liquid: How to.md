@@ -1,13 +1,16 @@
-#Welcome to `liquid`
+#The `liquid` 
 
 `liquid` is a simple CLI math application that can solve simple math problems.
 
-#How is the code organised
+#How is the code organised?
 
 This is the directory structure:
 ```
 └── liquid
     ├── liquid.cpp
+    ├── testing.cpp
+    ├── shunting-yard.cpp
+    ├── shunting-yard.h
     ├── Makefile
     └── src
         ├── math-lib.h
@@ -26,7 +29,7 @@ We've already made the CLI which can be used to input a math expression and get 
 >Credit: @bamos for implementing the Shunting-Yard Algorithm in `cpp`.
 It's basically the RPN expression parser, which pushes into a `stack` to parse an expression and then evaluate based on priority rules by `popping` the `stack`.
 
-The name of the CLI file is `liquid.cpp`. *You don't have to edit `licuid.cpp`.*
+The name of the CLI file is `liquid.cpp`. *You don't have to edit `liquid.cpp`.*
 
 #What do I edit?
 
