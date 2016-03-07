@@ -1,4 +1,4 @@
 ***
 | [Home](.) | [Liquid][liquid-code] |
 | --------- | --------------------- | 
-[liquid-code]: ../tree/master/cpp/liquid
+[liquid-code]: /arrow-/explore-git/tree/master/cpp/liquid

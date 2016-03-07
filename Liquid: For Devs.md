@@ -1,6 +1,6 @@
 #Liquid For Devs!
 
-We don't need to add functionality in `src/`, that is the participants' job *(See the wiki* **"Liquid: How to"** *page)*.
+We don't need to add functionality in `src/`, that is the participants' job *(See the wiki* **"[Liquid: How To](Liquid:-How-to)"** *page)*.
 **The main file is `liquid.cpp`.**
 
 This is the directory structure:
@@ -38,6 +38,7 @@ We need to change our `liquid.cpp` to utilise the power of `shunting-yard.cpp`.
 **That's not all!**
 Checkout the [issues](/arrow-/explore-git/issues) for details on adding function calls, exotic operators.
 
-***Comment on the issue to let everyone know you are working on this. Why should 4 people develop just 1 feature which can be developed singly and there are numerous other things to work on.***
-
+***
+***Comment on the issue to let everyone know you are working on this. Why should 14 people develop just 1 feature which can be developed by a far less number of people and there are numerous other things to work on.***
+***
 To work on this, you must understand the "Shuning Yard Algorithm" pretty well. The [wikipedia page has a lot of references](https://en.wikipedia.org/wiki/Shunting-yard_algorithm#External_links).
