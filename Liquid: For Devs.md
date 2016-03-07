@@ -1,6 +1,6 @@
 #Liquid For Devs!
 
-We don't need to add functionality in `src/`, that is the participants' job *(See the wiki* **"[Liquid: How To](Liquid:-How-to)"** *page)*.
+We don't need to add functionality in `src/`, that is the participants' job *(See the wiki* **"[Liquid: How To](./Liquid:-How-to)"** *page)*.
 **The main file is `liquid.cpp`.**
 
 This is the directory structure:
