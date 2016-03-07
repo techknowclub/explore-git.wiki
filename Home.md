@@ -4,5 +4,5 @@
 
 ##List of Projects
 
-### [Mathematics Solver (CLI) `liquid`](../cpp/liquid)
+### [Mathematics Solver (CLI) `liquid`](liquid)
 Desc....
