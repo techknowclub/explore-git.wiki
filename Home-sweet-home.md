@@ -27,3 +27,5 @@ The project is required to function bug-free with all the functionalities in smo
 ### [Mathematics Solver (CLI) `liquid`
 See the [Liquid For Devs](./Liquid:-For-Devs) page if you wish to contribute to the project.
 See the [Liquid How To](./Liquid:-How-to) page if you are a participant.
+
+nano is <3
