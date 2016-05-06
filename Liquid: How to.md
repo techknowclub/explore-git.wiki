@@ -44,6 +44,40 @@ double ml_sub(double, double);
 But, except the `add`, `mul`, `div`, and `sub`, files, the rest are empty.
 And there's also a template file (`ml_template.cpp`).
 
+#Operator Mapping
+
+The operators have been listed in their precedence order, last row has least priority.
+
+| Precedence | Symbol | Operation | Example |
+| --- | ------ | --------- | ------- |
+| 1   | ! | Factorial | `4! >> 24` |
+| 2   | ^ | Exponent  | `3^2 >> 9` fractional powers not suppoerted |
+| 3   | + | Unary_Positive_Symbol | Trivial      |
+| 3   | - | Unary_Negative_Symbol  | Trivial   |
+| 4   | P | Permutation | `10P3 >> 720` |
+| 4   | C | Choose    | `10C3 >> 120` |
+| 4   | # | GCD       | `343 # 21 >> 7` |
+| 4   | $ | LCM       | `24 $ 21 >> 168` |
+| 5   | * | Multiplication  | Trivial |
+| 5   | / | Division  | Trivial      |
+| 5   | % | Modulus   | `657%14 >> 13` |
+| 6   | + | Addition  | Trivial      |
+| 6   | - | Subtraction | Trivial      |
+| 7   | ( | Parenthesis | Trivial      |
+
+###List of implemented Functions
+
+`abs()`
+`ln()`, logarithm to the base `e` 
+`lb()`, logarithm to the base `2` 
+`lg()` / `log()`, logarithm to the base `10` 
+`sin()`
+`cos()`
+`tan()`
+`isPrime()`
+`factorise()`
+`nextPrime()`
+
 #Appendix
 
 **CLI**
