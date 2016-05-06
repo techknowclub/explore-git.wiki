@@ -26,7 +26,7 @@ This is the directory structure:
 
 
 We've already made the CLI which can be used to input a math expression and get the result.
->Credit: @bamos for implementing the Shunting-Yard Algorithm in `cpp`.
+>Credit: @bmars for implementing the Shunting-Yard Algorithm in `c`.
 It's basically the RPN expression parser, which pushes into a `stack` to parse an expression and then evaluate based on priority rules by `popping` the `stack`.
 
 The name of the CLI file is `liquid.cpp`. *You don't have to edit `liquid.cpp`.*
